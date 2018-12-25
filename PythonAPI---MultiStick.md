@@ -1,5 +1,6 @@
 # 1. Python API Reference
-https://software.intel.com/en-us/articles/OpenVINO-InferEngine#inpage-nav-12
+https://software.intel.com/en-us/articles/OpenVINO-InferEngine#inpage-nav-12  
+https://software.intel.com/en-us/articles/transitioning-from-intel-movidius-neural-compute-sdk-to-openvino-toolkit#inpage-nav-9  
 
 ## 1.1 Multi Stick
 https://software.intel.com/en-us/forums/computer-vision/topic/798625
