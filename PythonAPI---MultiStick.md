@@ -24,6 +24,7 @@ self.net = IENetwork.from_ir(model=model_xml, weights=model_bin)
 self.exec_net = self.plugin.load(network=self.net, num_requests=2)
 ```
 ## 1.4 Switch async (2 sticks)
+".wait(-1)" is synchronous processing.
 ```python
 self.exec_net.start_async(request_id=self.next_request_id, inputs={input_blob: image})
 if self.exec_net.requests[self.current_request_id].wait(-1) == 0:
