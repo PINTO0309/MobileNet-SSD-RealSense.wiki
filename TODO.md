@@ -1,0 +1,3 @@
+# TODO
+
+- [#11](https://github.com/PINTO0309/MobileNet-SSD-RealSense/issues/11) SingleStickSSDwithRealSense_OpenVINO_NCS2.py
