@@ -4,4 +4,6 @@ Welcome to the MobileNet-SSD-RealSense wiki!
 
 **2. [How to offload OpenVINO non-compliant layer to Tensorflow (undefined symbol: _ZN15InferenceEngine10TensorDescC1Ev)](https://software.intel.com/en-us/forums/computer-vision/topic/802345)**
 
-**3. [TODO](https://github.com/PINTO0309/MobileNet-SSD-RealSense/wiki/TODO)**
+**3. [How to make armv8 correspond to armhf](https://github.com/PINTO0309/MobileNet-SSD-RealSense/wiki/How-to-make-armv8-correspond-to-armhf)**
+
+**4. [TODO](https://github.com/PINTO0309/MobileNet-SSD-RealSense/wiki/TODO)**
