@@ -11,5 +11,5 @@
   2. Sort the tensors in order of distance
   3. Draw over the background image in order from the farthest object
   4. Only the black masking part is transmitted
-- [Memory leak investigation](http://nort-wmli.blogspot.com/2018/02/sar-raspberry-pi.html)
+- ~~[Memory leak investigation](http://nort-wmli.blogspot.com/2018/02/sar-raspberry-pi.html)~~
 - tiny-YoloV3 + MobileNet-SSD same time inference
