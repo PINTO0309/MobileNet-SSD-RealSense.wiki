@@ -13,3 +13,4 @@
   4. Only the black masking part is transmitted
 - ~~[Memory leak investigation](http://nort-wmli.blogspot.com/2018/02/sar-raspberry-pi.html)~~
 - tiny-YoloV3 + MobileNet-SSD same time inference
+- Other Topologies **https://software.intel.com/en-us/articles/OpenVINO-Using-TensorFlow#inpage-nav-2-1**
